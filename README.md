@@ -21,7 +21,7 @@ This repository contains my AI Product Management portfolio. It showcases projec
 2. Read each case study's README for details, artifacts, and demo links.
 
 ## Contact
-- Email: your.email@example.com
+- Email: rashmibhalavi93@gmail.com
 - LinkedIn: linkedin.com/in/yourprofile
 
 ---
